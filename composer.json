@@ -30,7 +30,7 @@
         "maatwebsite/excel": "^4.0",
         "netopia/payment": "^1.1",
         "plank/laravel-mediable": "^7.2",
-        "sentry/sentry-laravel": "^4.30",
+        "sentry/sentry-laravel": "^4.31",
         "spatie/laravel-responsecache": "^8.7",
         "spatie/laravel-translatable": "^6.15",
         "spatie/laravel-translation-loader": "^2.8",
