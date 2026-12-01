@@ -29,7 +29,7 @@
         "league/omnipay": "^3.2",
         "maatwebsite/excel": "^4.0",
         "netopia/payment": "^1.1",
-        "plank/laravel-mediable": "^7.1",
+        "plank/laravel-mediable": "^7.2",
         "sentry/sentry-laravel": "^4.30",
         "spatie/laravel-responsecache": "^8.7",
         "spatie/laravel-translatable": "^6.15",
