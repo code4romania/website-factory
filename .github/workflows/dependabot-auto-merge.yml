@@ -2,7 +2,7 @@
 # For PRs that develop merge conflicts, comment `@dependabot rebase` manually.
 name: Dependabot auto-merge
 
-on: pull_request_target
+on: pull_request
 
 permissions:
   contents: write
