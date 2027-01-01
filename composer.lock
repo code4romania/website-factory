@@ -6975,16 +6975,16 @@
         },
         {
             "name": "spatie/laravel-responsecache",
-            "version": "8.7.0",
+            "version": "8.7.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/laravel-responsecache.git",
-                "reference": "0773a95751172f1a1c4f0410f60fb7e16bc099ed"
+                "reference": "b2f52de4f545348c6c7958e74a69ac14f9a4b7ee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/laravel-responsecache/zipball/0773a95751172f1a1c4f0410f60fb7e16bc099ed",
-                "reference": "0773a95751172f1a1c4f0410f60fb7e16bc099ed",
+                "url": "https://api.github.com/repos/spatie/laravel-responsecache/zipball/b2f52de4f545348c6c7958e74a69ac14f9a4b7ee",
+                "reference": "b2f52de4f545348c6c7958e74a69ac14f9a4b7ee",
                 "shasum": ""
             },
             "require": {
@@ -7047,7 +7047,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/laravel-responsecache/issues",
-                "source": "https://github.com/spatie/laravel-responsecache/tree/8.7.0"
+                "source": "https://github.com/spatie/laravel-responsecache/tree/8.7.1"
             },
             "funding": [
                 {
@@ -7059,7 +7059,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-13T09:29:57+00:00"
+            "time": "2026-12-17T09:52:46+00:00"
         },
         {
             "name": "spatie/laravel-translatable",
