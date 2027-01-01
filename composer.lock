@@ -11466,16 +11466,16 @@
         },
         {
             "name": "fruitcake/laravel-debugbar",
-            "version": "v4.4.5",
+            "version": "v4.4.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/fruitcake/laravel-debugbar.git",
-                "reference": "679c389306cd6255dbb3d2a9350d846c2e991dcc"
+                "reference": "c090cacd2cfc657c11a93adc2cfdad7f8c55604a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/fruitcake/laravel-debugbar/zipball/679c389306cd6255dbb3d2a9350d846c2e991dcc",
-                "reference": "679c389306cd6255dbb3d2a9350d846c2e991dcc",
+                "url": "https://api.github.com/repos/fruitcake/laravel-debugbar/zipball/c090cacd2cfc657c11a93adc2cfdad7f8c55604a",
+                "reference": "c090cacd2cfc657c11a93adc2cfdad7f8c55604a",
                 "shasum": ""
             },
             "require": {
@@ -11553,7 +11553,7 @@
             ],
             "support": {
                 "issues": "https://github.com/fruitcake/laravel-debugbar/issues",
-                "source": "https://github.com/fruitcake/laravel-debugbar/tree/v4.4.5"
+                "source": "https://github.com/fruitcake/laravel-debugbar/tree/v4.4.6"
             },
             "funding": [
                 {
@@ -11565,7 +11565,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-28T13:25:29+00:00"
+            "time": "2026-12-27T16:21:27+00:00"
         },
         {
             "name": "hamcrest/hamcrest-php",
@@ -12119,16 +12119,16 @@
         },
         {
             "name": "php-debugbar/php-debugbar",
-            "version": "v3.8.1",
+            "version": "v3.8.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-debugbar/php-debugbar.git",
-                "reference": "d04a382b80e320c7abdbe9fc66e83b34e80edef4"
+                "reference": "62271ddf49dbdae4ac44fe97eeb1921ee3a4b0fa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-debugbar/php-debugbar/zipball/d04a382b80e320c7abdbe9fc66e83b34e80edef4",
-                "reference": "d04a382b80e320c7abdbe9fc66e83b34e80edef4",
+                "url": "https://api.github.com/repos/php-debugbar/php-debugbar/zipball/62271ddf49dbdae4ac44fe97eeb1921ee3a4b0fa",
+                "reference": "62271ddf49dbdae4ac44fe97eeb1921ee3a4b0fa",
                 "shasum": ""
             },
             "require": {
@@ -12150,7 +12150,7 @@
                 "phpstan/phpstan": "^2.1",
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
-                "phpunit/phpunit": "^10",
+                "phpunit/phpunit": "^11.1",
                 "predis/predis": "^3.3",
                 "shipmonk/phpstan-rules": "^4.3",
                 "symfony/browser-kit": "^6.4|7.0",
@@ -12205,7 +12205,7 @@
             ],
             "support": {
                 "issues": "https://github.com/php-debugbar/php-debugbar/issues",
-                "source": "https://github.com/php-debugbar/php-debugbar/tree/v3.8.1"
+                "source": "https://github.com/php-debugbar/php-debugbar/tree/v3.8.4"
             },
             "funding": [
                 {
@@ -12217,7 +12217,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-25T20:20:41+00:00"
+            "time": "2026-12-27T15:14:27+00:00"
         },
         {
             "name": "php-debugbar/symfony-bridge",
